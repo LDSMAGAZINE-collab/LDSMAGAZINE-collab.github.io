@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>Feliz Aniversário</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600&family=Great+Vibes&family=Montserrat:wght@400;600&display=swap" rel="stylesheet">
+
+<style>
+body {
+  background: radial-gradient(circle, #2b1a14, #120907);
+  margin: 0;
+  padding: 40px 0;
+  font-family: 'Playfair Display', serif;
+  display: flex;
+  justify-content: center;
+}
+
+.container {
+  width: 100%;
+  max-width: 750px;
+  padding: 0 20px;
+}
+
+.carta {
+  background:
+    linear-gradient(135deg, rgba(0,0,0,0.03), rgba(0,0,0,0)),
+    #f3e4c8;
+  border-radius: 8px;
+  padding: 55px 50px;
+  box-shadow:
+    inset 0 0 40px rgba(0,0,0,0.15),
+    0 25px 50px rgba(0,0,0,0.6);
+  position: relative;
+}
+
+.carta::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image:
+    radial-gradient(circle at 15% 25%, rgba(0,0,0,0.08), transparent 45%),
+    radial-gradient(circle at 85% 70%, rgba(0,0,0,0.06), transparent 45%);
+  pointer-events: none;
+  border-radius: 8px;
+}
+
+.titulo {
+  font-family: 'Great Vibes', cursive;
+  font-size: 44px;
+  text-align: center;
+  color: #5a0f14;
+  margin-bottom: 25px;
+}
+
+/* INSTRUÇÃO */
+.instrucao {
+  text-align: center;
+  margin: 10px 0 50px 0;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 15px;
+  letter-spacing: 0.5px;
+  color: #3a1f16;
+}
+
+/* LINK DA MÚSICA */
+.link-musica {
+  margin-top: 18px;
+}
+
+.link-musica a {
+  display: inline-block;
+  padding: 10px 20px;
+  border: 2px solid #5a0f14;
+  color: #5a0f14;
+  font-weight: 600;
+  text-decoration: none;
+  border-radius: 4px;
+  transition: 0.2s ease;
+}
+
+.link-musica a:hover {
+  background: #5a0f14;
+  color: #f3e4c8;
+}
+
+.texto {
+  font-size: 20px;
+  line-height: 1.9;
+  color: #2b1a14;
+}
+
+.assinatura {
+  margin-top: 60px;
+  text-align: right;
+  font-family: 'Great Vibes', cursive;
+  font-size: 36px;
+  color: #5a0f14;
+}
+
+@media (max-width: 600px) {
+  .carta {
+    padding: 40px 28px;
+  }
+
+  .texto {
+    font-size: 18px;
+  }
+
+  .titulo {
+    font-size: 38px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+  <div class="carta">
+
+    <div class="titulo">Parabéns pelos 23 anos</div>
+
+    <div class="instrucao">
+      Antes de ler, coloque os fones e escute esta música:
+      <div class="link-musica">
+        🎧 <a href="https://youtu.be/6Cp6mKbRTQY?si=tbplmtWXOTqcCtXT" target="_blank">
+          É PRA OUVIR O SOM
+        </a>
+      </div>
+    </div>
+
+    <div class="texto">
+      Apesar do seu nome ser Adriano, para mim você sempre foi o Junior.<br>
+      A gente dividiu casa, fases, tempo de aprendizado, silêncios e risadas.<br>
+      Em muitos momentos, você não foi só primo, você foi irmão.<br><br>
+
+      E por isso eu só poderia te desejar o melhor que o mundo tem a oferecer.<br>
+      Que tudo chegue na sua vida como um meteoro, sem tempo para questionar
+      se é certo ou se você merece, e sem tempo para se sabotar.<br>
+      Que você só sinta o impacto das coisas boas que você merece.<br><br>
+
+      A vida é uma só.<br> Viva.<br> Experimente.<br>
+      Não carregue culpas que nunca foram só suas
+      e não se prenda a responsabilidades que não te pertencem.<br>
+      Mas acima de tudo, se torne o único responsável pelas suas decisões
+      e não se arrependa delas.<br>
+      Apenas aprenda a viver com o que você decidiu não transformar em arrependimento.<br><br>
+
+      A gente veio de uma família quebrada,
+      mas isso não define o nosso valor.<br>
+      Terapia é uma ferramenta.<br>
+      Autoestima se constrói.<br>
+      Amor também nasce da forma como você se trata.<br><br>
+
+      Como nas histórias que a gente gosta, ninguém cresce sozinho.<br>
+      E mesmo com as falhas, você segue.<br>
+      Tá ligado o Naruto? Ele cresceu sozinho, sem referência,
+      mas encontrou laços que viraram família.<br>
+      Ou o Yuji, em Jujutsu Kaisen, que aprende que viver
+      também é assumir dores, mas escolher continuar sendo humano.<br>
+      Ou até em Demon Slayer, onde os irmãos seguem em frente
+      mesmo quando o mundo tenta quebrar tudo.<br>
+      A gente nunca teve uma história simples,
+      mas a gente seguiu.<br><br>
+
+      Obrigado pelo nosso tempo junto na infância,
+      quando eu te fazia rir o suficiente para você ter que correr ao banheiro.<br>
+      Na adolescência, quando jogávamos Pokémon emulado ou Minecraft.<br>
+      E agora adultos, obrigado pelo nosso tempo hoje.<br><br>
+
+      Eu sou muito feliz pela pessoa que você é hoje,
+      independente das nossas diferenças.
+    </div>
+
+    <div class="assinatura">
+      Leo
+    </div>
+
+  </div>
+</div>
+
+</body>
+</html>
+
